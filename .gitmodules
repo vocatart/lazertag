@@ -1,0 +1,6 @@
+[submodule "libs/dtxcs"]
+	path = libs/dtxcs
+	url = https://github.com/invoxiPlayGames/dtxcs
+[submodule "libs/MiloLib"]
+	path = libs/MiloLib
+	url = https://github.com/ihatecompvir/MiloLib.git

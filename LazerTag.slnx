@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/libs/" />
+  <Folder Name="/libs/dtxcs/">
+    <Project Path="libs/dtxcs/DTXTool/DTXTool.csproj" />
+  </Folder>
+  <Folder Name="/libs/dtxcs/Library/">
+    <Project Path="libs/dtxcs/Library/DtxCS.csproj" />
+  </Folder>
+  <Folder Name="/libs/MiloLib/">
+    <Project Path="libs/MiloLib/MiloLib/MiloLib.csproj" />
+  </Folder>
+  <Project Path="HamInfo/HamInfo.csproj" />
+  <Project Path="LazerTag/LazerTag.csproj" />
+</Solution>
